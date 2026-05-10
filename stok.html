@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informasi Stok - SITTA</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body
+    onload="
+      cekLogin();
+      tampilkanStok();
+    "
+  >
+    <header>
+      <h2>SITTA - Informasi Stok Bahan Ajar</h2>
+      <div>
+        <span id="user-role" style="margin-right: 15px"></span>
+        <button onclick="logout()" class="btn-danger">Logout</button>
+      </div>
+    </header>
+
+    <div class="container">
+      <nav class="sidebar">
+        <a href="dashboard.html">Beranda Dashboard</a>
+        <a href="stok.html" id="menu-stok" class="active"
+          >Informasi Bahan Ajar</a
+        >
+        <a href="tracking.html">Tracking Pengiriman</a>
+      </nav>
+
+      <div class="content">
+        <div class="card">
+          <h3>Tambah Stok Baru</h3>
+          <form
+            id="form-tambah-stok"
+            onsubmit="
+              event.preventDefault();
+              tambahStok();
+            "
+            style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px"
+          >
+            <div>
+              <label for="new-kode">Kode Barang:</label>
+              <input type="text" id="new-kode" required />
+            </div>
+            <div>
+              <label for="new-nama">Nama Barang:</label>
+              <input type="text" id="new-nama" required />
+            </div>
+            <div>
+              <label for="new-jenis">Jenis:</label>
+              <input type="text" id="new-jenis" required />
+            </div>
+            <div>
+              <label for="new-stok">Jumlah Stok:</label>
+              <input type="number" id="new-stok" min="1" required />
+            </div>
+            <div style="grid-column: span 2">
+              <button type="submit" style="width: 100%">Tambah Barang</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Daftar Stok Bahan Ajar</h3>
+          <p>Berikut ini adalah tabel ketersediaan stok buku saat ini.</p>
+
+          <table id="tabel-stok">
+            <thead>
+              <tr>
+                <th>Kode Barang</th>
+                <th>Nama Barang</th>
+                <th>Jenis</th>
+                <th>Stok Tersedia</th>
+                <th>Cover / Sampul</th>
+              </tr>
+            </thead>
+            <tbody id="isi-tabel-stok"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

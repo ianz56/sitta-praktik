@@ -1,11 +1,11 @@
-var dataPengguna = [
+﻿var dataPengguna = [
   {
     id: 1,
     nama: "Rina Wulandari",
     email: "rina@ut.ac.id",
     password: "rina123",
     role: "UPBJJ-UT",
-    lokasi: "UPBJJ Jakarta"
+    lokasi: "UPBJJ Jakarta",
   },
   {
     id: 2,
@@ -13,7 +13,7 @@ var dataPengguna = [
     email: "agus@ut.ac.id",
     password: "agus123",
     role: "UPBJJ-UT",
-    lokasi: "UPBJJ Makassar"
+    lokasi: "UPBJJ Makassar",
   },
   {
     id: 3,
@@ -21,7 +21,7 @@ var dataPengguna = [
     email: "siti@ut.ac.id",
     password: "siti123",
     role: "Puslaba",
-    lokasi: "Pusat"
+    lokasi: "Pusat",
   },
   {
     id: 4,
@@ -29,7 +29,7 @@ var dataPengguna = [
     email: "doni@ut.ac.id",
     password: "doni123",
     role: "Fakultas",
-    lokasi: "FISIP"
+    lokasi: "FISIP",
   },
   {
     id: 5,
@@ -37,8 +37,8 @@ var dataPengguna = [
     email: "admin@ut.ac.id",
     password: "admin123",
     role: "Administrator",
-    lokasi: "Pusat"
-  }
+    lokasi: "Pusat",
+  },
 ];
 
 var dataBahanAjar = [
@@ -49,7 +49,7 @@ var dataBahanAjar = [
     jenisBarang: "BMP",
     edisi: "2",
     stok: 548,
-    cover: "img/pengantar_komunikasi.jpg"
+    cover: "img/pengantar_komunikasi.jpg",
   },
   {
     kodeLokasi: "0JKT01",
@@ -58,7 +58,7 @@ var dataBahanAjar = [
     jenisBarang: "BMP",
     edisi: "3",
     stok: 392,
-    cover: "img/manajemen_keuangan.jpg"
+    cover: "img/manajemen_keuangan.jpg",
   },
   {
     kodeLokasi: "0SBY02",
@@ -67,7 +67,7 @@ var dataBahanAjar = [
     jenisBarang: "BMP",
     edisi: "1",
     stok: 278,
-    cover: "img/kepemimpinan.jpg"
+    cover: "img/kepemimpinan.jpg",
   },
   {
     kodeLokasi: "0MLG01",
@@ -76,7 +76,7 @@ var dataBahanAjar = [
     jenisBarang: "BMP",
     edisi: "2",
     stok: 165,
-    cover: "img/mikrobiologi.jpg"
+    cover: "img/mikrobiologi.jpg",
   },
   {
     kodeLokasi: "0UPBJJBDG",
@@ -85,12 +85,12 @@ var dataBahanAjar = [
     jenisBarang: "BMP",
     edisi: "4",
     stok: 204,
-    cover: "img/paud_perkembangan.jpg"
-  }
+    cover: "img/paud_perkembangan.jpg",
+  },
 ];
 
 var dataTracking = {
-  "2023001234": {
+  2023001234: {
     nomorDO: "2023001234",
     nama: "Rina Wulandari",
     status: "Dalam Perjalanan",
@@ -101,19 +101,20 @@ var dataTracking = {
     perjalanan: [
       {
         waktu: "2025-08-25 10:12:20",
-        keterangan: "Penerimaan di Loket: TANGERANG SELATAN. Pengirim: Universitas Terbuka"
+        keterangan:
+          "Penerimaan di Loket: TANGERANG SELATAN. Pengirim: Universitas Terbuka",
       },
       {
         waktu: "2025-08-25 14:07:56",
-        keterangan: "Tiba di Hub: TANGERANG SELATAN"
+        keterangan: "Tiba di Hub: TANGERANG SELATAN",
       },
       {
         waktu: "2025-08-25 10:12:20",
-        keterangan: "Diteruskan ke Kantor Jakarta Selatan"
-      }
-    ]
+        keterangan: "Diteruskan ke Kantor Jakarta Selatan",
+      },
+    ],
   },
-  "2023005678": {
+  2023005678: {
     nomorDO: "2023005678",
     nama: "Agus Pranoto",
     status: "Dikirim",
@@ -124,28 +125,29 @@ var dataTracking = {
     perjalanan: [
       {
         waktu: "2025-08-25 10:12:20",
-        keterangan: "Penerimaan di Loket: TANGERANG SELATAN. Pengirim: Universitas Terbuka"
+        keterangan:
+          "Penerimaan di Loket: TANGERANG SELATAN. Pengirim: Universitas Terbuka",
       },
       {
         waktu: "2025-08-25 14:07:56",
-        keterangan: "Tiba di Hub: TANGERANG SELATAN"
+        keterangan: "Tiba di Hub: TANGERANG SELATAN",
       },
       {
         waktu: "2025-08-25 16:30:10",
-        keterangan: "Diteruskan ke Kantor Kota Bandung"
+        keterangan: "Diteruskan ke Kantor Kota Bandung",
       },
       {
         waktu: "2025-08-26 12:15:33",
-        keterangan: "Tiba di Hub: Kota BANDUNG"
+        keterangan: "Tiba di Hub: Kota BANDUNG",
       },
       {
         waktu: "2025-08-26 15:06:12",
-        keterangan: "Proses antar ke Cimahi"
+        keterangan: "Proses antar ke Cimahi",
       },
       {
         waktu: "2025-08-26 20:00:00",
-        keterangan: "Selesai Antar. Penerima: Agus Pranoto"
-      }
-    ]
-  }
+        keterangan: "Selesai Antar. Penerima: Agus Pranoto",
+      },
+    ],
+  },
 };
