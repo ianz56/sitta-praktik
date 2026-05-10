@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SITTA - Sistem Informasi Tata Kelola Bahan Ajar Universitas Terbuka. Login untuk mengakses dashboard."
+    />
+    <title>Login - SITTA | Universitas Terbuka</title>
+
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect fill=%22%23003366%22 rx=%2220%22 width=%22100%22 height=%22100%22/><text y=%22.9em%22 x=%2250%22 text-anchor=%22middle%22 font-size=%2270%22>📚</text></svg>"
+    />
+  </head>
+  <body>
+    <main class="login-page" role="main">
+      <section class="login-card">
+        <header class="login-card__header">
+          <div class="login-card__logo" aria-hidden="true">UT</div>
+          <h1 class="login-card__title">SITTA</h1>
+          <p class="login-card__subtitle">
+            Sistem Informasi Tata Kelola Bahan Ajar
+          </p>
+        </header>
+
+        <form id="login-form" novalidate>
+          <div class="form-group">
+            <label for="login-email"
+              >Email <span class="required">*</span></label
+            >
+            <input
+              type="email"
+              id="login-email"
+              class="form-input"
+              placeholder="contoh@ut.ac.id"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="login-password"
+              >Password <span class="required">*</span></label
+            >
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="login-password"
+                class="form-input"
+                placeholder="Masukkan password"
+                autocomplete="current-password"
+                required
+              />
+              <button
+                type="button"
+                class="password-toggle"
+                id="toggle-password"
+                aria-label="Tampilkan password"
+              >
+                👁
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--primary" id="btn-login">
+            Masuk ke Dashboard
+          </button>
+        </form>
+
+        <footer class="login-card__footer">
+          <p>&copy; 2026 Universitas Terbuka - SITTA v1.0</p>
+        </footer>
+      </section>
+    </main>
+
+    <!-- JS -->
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

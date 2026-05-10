@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lacak pengiriman bahan ajar - masukkan nomor DO untuk melihat status dan riwayat perjalanan."
+    />
+    <title>Tracking - SITTA</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect fill=%22%23003366%22 rx=%2220%22 width=%22100%22 height=%22100%22/><text y=%22.9em%22 x=%2250%22 text-anchor=%22middle%22 font-size=%2270%22>📚</text></svg>"
+    />
+  </head>
+  <body>
+    <div class="app-layout">
+      <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+      <aside
+        class="sidebar"
+        id="sidebar"
+        role="navigation"
+        aria-label="Navigasi utama"
+      >
+        <header class="sidebar__header">
+          <div class="sidebar__logo">
+            <div class="sidebar__logo-icon">UT</div>
+            <div>
+              <span class="sidebar__logo-text">SITTA</span>
+              <span class="sidebar__logo-sub">Bahan Ajar UT</span>
+            </div>
+          </div>
+        </header>
+        <nav class="sidebar__nav">
+          <p class="sidebar__nav-label">Menu Utama</p>
+          <ul>
+            <li class="sidebar__nav-item">
+              <a href="dashboard.html">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="3" y="3" width="7" height="7" />
+                  <rect x="14" y="3" width="7" height="7" />
+                  <rect x="14" y="14" width="7" height="7" />
+                  <rect x="3" y="14" width="7" height="7" />
+                </svg>
+                Dashboard
+              </a>
+            </li>
+            <li class="sidebar__nav-item">
+              <a href="inventaris.html">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                  <line x1="3" y1="6" x2="21" y2="6" />
+                  <path d="M16 10a4 4 0 01-8 0" />
+                </svg>
+                Inventaris
+              </a>
+            </li>
+            <li class="sidebar__nav-item">
+              <a href="tracking.html">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="1" y="3" width="15" height="13" />
+                  <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                  <circle cx="5.5" cy="18.5" r="2.5" />
+                  <circle cx="18.5" cy="18.5" r="2.5" />
+                </svg>
+                Tracking
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <div class="sidebar__user">
+          <div class="sidebar__user-avatar">U</div>
+          <div class="sidebar__user-info">
+            <div class="sidebar__user-name" id="sidebar-user-name">User</div>
+            <div class="sidebar__user-role" id="sidebar-user-role">Role</div>
+          </div>
+          <button
+            class="sidebar__user-logout"
+            id="btn-logout"
+            title="Logout"
+            aria-label="Logout"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4" />
+              <polyline points="16 17 21 12 16 7" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+            </svg>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-content" role="main">
+        <header class="top-header">
+          <div class="top-header__left">
+            <button
+              class="top-header__toggle"
+              id="sidebar-toggle"
+              aria-label="Toggle sidebar"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+              </svg>
+            </button>
+            <nav class="top-header__breadcrumb" aria-label="Breadcrumb">
+              <a href="dashboard.html">SITTA</a>
+              <span class="separator">/</span>
+              <span class="current">Tracking</span>
+            </nav>
+          </div>
+        </header>
+
+        <div class="page-content">
+          <h1 class="page-title">Lacak Pengiriman</h1>
+          <p class="page-subtitle">
+            Masukkan nomor Delivery Order (DO) untuk melacak status pengiriman
+            bahan ajar.
+          </p>
+
+          <section class="tracking-search" aria-label="Form pencarian tracking">
+            <h2 class="tracking-search__title">Cari Pengiriman</h2>
+            <p class="tracking-search__subtitle">
+              Masukkan nomor DO untuk melihat detail dan riwayat perjalanan
+            </p>
+            <form class="tracking-search__form" id="tracking-form" novalidate>
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="tracking-input"
+                  class="form-input"
+                  placeholder="Contoh: 2023001234"
+                  aria-label="Nomor Delivery Order"
+                />
+              </div>
+              <button type="submit" class="btn btn--primary">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                Lacak
+              </button>
+            </form>
+          </section>
+
+          <section
+            id="tracking-result"
+            aria-label="Hasil pencarian tracking"
+          ></section>
+
+          <section style="margin-top: var(--space-xl)">
+            <div class="section-header">
+              <h2 class="section-title">Semua Pengiriman</h2>
+            </div>
+            <div class="tracking-overview" id="tracking-overview"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/tracking.js"></script>
+  </body>
+</html>
