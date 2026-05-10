@@ -176,9 +176,6 @@ function cariTracking() {
 
     var html = "<h4>Nama Mahasiswa: " + data.nama + "</h4>";
     html += "<p><strong>Status:</strong> " + data.status + "</p>";
-
-    // Progress bar removed per request (status text remains)
-
     html += "<table>";
     html += "<tr><th>Ekspedisi</th><td>" + data.ekspedisi + "</td></tr>";
     html += "<tr><th>Tanggal Kirim</th><td>" + data.tanggalKirim + "</td></tr>";
